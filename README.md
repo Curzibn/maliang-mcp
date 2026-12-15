@@ -4,6 +4,8 @@
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP-047857)](https://maliang.wizthink.cn/api/mcp)
 [![OpenAPI](https://img.shields.io/badge/OpenAPI-Docs-0f172a)](https://maliang.wizthink.cn/api/docs)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-curzibn-maliang-mcp-a0bc6e91/badge.svg)](https://www.tensorblock.co/mcp/servers/github-curzibn-maliang-mcp-a0bc6e91)
+
 Hosted **Digital Human Video Generation** and **Short-Video Subtitle Extraction** service with a native remote **Streamable HTTP MCP** server and REST API.
 
 Give any AI agent (Claude Code, Cursor, Windsurf, or custom workflows) the ability to generate 1080p lip-synced talking-head digital human videos with face restoration and optional burned-in subtitles — **zero local GPU or installation required**.
