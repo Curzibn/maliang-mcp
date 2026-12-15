@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cn.wizthink/maliang",
+  "title": "MaLiang (神笔马良) — Digital Human Video Generation API & MCP",
+  "description": "Generate 1080p lip-synced digital human videos & extract short-video subtitles via API / remote MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://maliang.wizthink.cn",
+  "repository": {
+    "url": "https://github.com/Curzibn/maliang-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://maliang.wizthink.cn/api/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "MaLiang API Key. Get a free no-signup 60s / 7-day trial key (with built-in demo avatar) at https://maliang.wizthink.cn or POST https://maliang.wizthink.cn/api/trial/key. Docs: https://maliang.wizthink.cn/api/docs | https://maliang.wizthink.cn/llms.txt",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "X-API-Secret",
+          "description": "MaLiang API Secret paired with X-API-Key (obtain via https://maliang.wizthink.cn or POST https://maliang.wizthink.cn/api/trial/key).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
